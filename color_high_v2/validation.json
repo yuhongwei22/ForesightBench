@@ -1,0 +1,1312 @@
+{
+  "reference": {
+    "branch": "pzj",
+    "directory": "color_high"
+  },
+  "fps": 30,
+  "episode_count": 12,
+  "light_count": 9,
+  "material_count": 12,
+  "total_decoded_frames": 18170,
+  "episodes": [
+    {
+      "file": "OD4_easy_color.mp4",
+      "task": "OD4",
+      "difficulty": "easy",
+      "seed": 2207337,
+      "robot": "dual ARX-X5",
+      "light": "day",
+      "light_name": "明亮漫射日光",
+      "material": "marble",
+      "material_name": "金纹石面",
+      "texture_number": 19,
+      "roughness": 0.38,
+      "metallic": 0.0,
+      "clutter": [
+        {
+          "name": "notebook",
+          "xy_m": [
+            -0.35709266067920703,
+            0.07494847799863918
+          ],
+          "yaw_rad": -0.13418078512019485
+        },
+        {
+          "name": "phone",
+          "xy_m": [
+            -0.16633445119871332,
+            0.10502033368502649
+          ],
+          "yaw_rad": 0.28239003914326255
+        },
+        {
+          "name": "rectangular_cork_mat",
+          "xy_m": [
+            0.013581289570547939,
+            0.11012394033383151
+          ],
+          "yaw_rad": -0.062128978033670026
+        },
+        {
+          "name": "highlighter",
+          "xy_m": [
+            0.1681497577850813,
+            0.08815647471031772
+          ],
+          "yaw_rad": -0.5165282641403453
+        },
+        {
+          "name": "eraser",
+          "xy_m": [
+            0.3011409908821211,
+            0.10152142170296331
+          ],
+          "yaw_rad": 0.36898817498064607
+        },
+        {
+          "name": "memo_pad",
+          "xy_m": [
+            0.4442481233091142,
+            0.06602853477377406
+          ],
+          "yaw_rad": -0.05713731171757824
+        },
+        {
+          "name": "coffee_cup",
+          "xy_m": [
+            -0.4292612649800757,
+            -0.046694189350931774
+          ],
+          "yaw_rad": -0.11699246945336116
+        },
+        {
+          "name": "pencil_box",
+          "xy_m": [
+            -0.3564806027348298,
+            -0.13015203069242312
+          ],
+          "yaw_rad": -0.19627141589107538
+        }
+      ],
+      "initial_clutter_pixels": [
+        1730,
+        844,
+        741,
+        648,
+        1131,
+        1608,
+        599,
+        917
+      ],
+      "task_checks": {
+        "physical expert and synchronized capture": true,
+        "ball held in moving tray": true,
+        "no detected task-clutter contacts": true
+      },
+      "resolution": [
+        1280,
+        720
+      ],
+      "fps": 30,
+      "decoded_frames": 95,
+      "codec": "h264",
+      "sha256": "fb1c2cb3dcd649279e6022391019795e9c405d1fd733f3946febb56ac91f7f70",
+      "bytes": 333873,
+      "success": true,
+      "reference_frames": 95
+    },
+    {
+      "file": "OD4_medium_color.mp4",
+      "task": "OD4",
+      "difficulty": "medium",
+      "seed": 4438249,
+      "robot": "dual ARX-X5",
+      "light": "violet",
+      "light_name": "暮色冷暖混光",
+      "material": "linen",
+      "material_name": "米色织物",
+      "texture_number": 101,
+      "roughness": 0.94,
+      "metallic": 0.0,
+      "clutter": [
+        {
+          "name": "notebook",
+          "xy_m": [
+            -0.35170266045912635,
+            0.085225013370231
+          ],
+          "yaw_rad": -0.07189375550295718
+        },
+        {
+          "name": "phone",
+          "xy_m": [
+            -0.1644121058337844,
+            0.10854671620521618
+          ],
+          "yaw_rad": 0.18986497077790288
+        },
+        {
+          "name": "rectangular_cork_mat",
+          "xy_m": [
+            0.016682880166669196,
+            0.10252869680303668
+          ],
+          "yaw_rad": -0.13372980557849762
+        },
+        {
+          "name": "highlighter",
+          "xy_m": [
+            0.16647230570361418,
+            0.09115906925778164
+          ],
+          "yaw_rad": -0.37241797031404494
+        },
+        {
+          "name": "eraser",
+          "xy_m": [
+            0.2984643873551483,
+            0.11414066282862091
+          ],
+          "yaw_rad": 0.042480926603462255
+        },
+        {
+          "name": "memo_pad",
+          "xy_m": [
+            0.4469100287811871,
+            0.08066291067300058
+          ],
+          "yaw_rad": -0.041399061069123444
+        },
+        {
+          "name": "coffee_cup",
+          "xy_m": [
+            -0.442202159447536,
+            -0.05775877778014219
+          ],
+          "yaw_rad": -0.027699705274609132
+        },
+        {
+          "name": "pencil_box",
+          "xy_m": [
+            -0.3694130630416761,
+            -0.12739670777531173
+          ],
+          "yaw_rad": -0.31878340322842147
+        }
+      ],
+      "initial_clutter_pixels": [
+        1734,
+        870,
+        749,
+        623,
+        1277,
+        1274,
+        590,
+        937
+      ],
+      "task_checks": {
+        "physical expert and synchronized capture": true,
+        "ball held in moving tray": true,
+        "no detected task-clutter contacts": true
+      },
+      "resolution": [
+        1280,
+        720
+      ],
+      "fps": 30,
+      "decoded_frames": 142,
+      "codec": "h264",
+      "sha256": "a1eebbfa6dc394ff632ad6cda3817e6a10feca0055d141780191d42d05fb0957",
+      "bytes": 317538,
+      "success": true,
+      "reference_frames": 142
+    },
+    {
+      "file": "OD4_hard_color.mp4",
+      "task": "OD4",
+      "difficulty": "hard",
+      "seed": 7002474,
+      "robot": "dual ARX-X5",
+      "light": "gold",
+      "light_name": "低角度金色斜阳",
+      "material": "mauve",
+      "material_name": "灰紫涂层",
+      "texture_number": 66,
+      "roughness": 0.52,
+      "metallic": 0.0,
+      "clutter": [
+        {
+          "name": "notebook",
+          "xy_m": [
+            -0.3604079855873749,
+            0.07648279170581557
+          ],
+          "yaw_rad": -0.25905807838869377
+        },
+        {
+          "name": "phone",
+          "xy_m": [
+            -0.16215805287804955,
+            0.11507255067098304
+          ],
+          "yaw_rad": 0.30319037717012404
+        },
+        {
+          "name": "rectangular_cork_mat",
+          "xy_m": [
+            0.019675925780647627,
+            0.11312027229583554
+          ],
+          "yaw_rad": -0.13139895210028796
+        },
+        {
+          "name": "highlighter",
+          "xy_m": [
+            0.1676651935223772,
+            0.0816303832635695
+          ],
+          "yaw_rad": -0.3721592600086561
+        },
+        {
+          "name": "eraser",
+          "xy_m": [
+            0.2927635956502823,
+            0.10155075302086287
+          ],
+          "yaw_rad": 0.24962319180155448
+        },
+        {
+          "name": "memo_pad",
+          "xy_m": [
+            0.43457106534752044,
+            0.07243458083518284
+          ],
+          "yaw_rad": -0.03448866108334392
+        },
+        {
+          "name": "coffee_cup",
+          "xy_m": [
+            -0.4297643810196566,
+            -0.05861816846829377
+          ],
+          "yaw_rad": 0.15735429668033324
+        },
+        {
+          "name": "pencil_box",
+          "xy_m": [
+            -0.36830828537916116,
+            -0.12709867161298485
+          ],
+          "yaw_rad": -0.2766226651617318
+        }
+      ],
+      "initial_clutter_pixels": [
+        1759,
+        849,
+        757,
+        620,
+        1166,
+        1744,
+        598,
+        924
+      ],
+      "task_checks": {
+        "physical expert and synchronized capture": true,
+        "ball held in moving tray": true,
+        "no detected task-clutter contacts": true
+      },
+      "resolution": [
+        1280,
+        720
+      ],
+      "fps": 30,
+      "decoded_frames": 91,
+      "codec": "h264",
+      "sha256": "d2a0e6df6bb7159f15b60e60e5e769bbc805165d25e0c3c5856b7e4fed2a4fbe",
+      "bytes": 421595,
+      "success": true,
+      "reference_frames": 77
+    },
+    {
+      "file": "PD2_easy_color.mp4",
+      "task": "PD2",
+      "difficulty": "easy",
+      "seed": 2,
+      "robot": "dual Piper",
+      "light": "amber",
+      "light_name": "暖钨灯侧照",
+      "material": "ash",
+      "material_name": "浅灰木纹",
+      "texture_number": 23,
+      "roughness": 0.75,
+      "metallic": 0.0,
+      "clutter": [
+        {
+          "name": "notebook",
+          "table_xy_m": [
+            -0.3470415027347292,
+            0.23486036417708758
+          ],
+          "yaw_rad": -0.2928902548042241,
+          "xy_m": [
+            -0.3470415027347292,
+            0.23486036417708758
+          ]
+        },
+        {
+          "name": "phone",
+          "table_xy_m": [
+            -0.1343080659753292,
+            0.21724755328215423
+          ],
+          "yaw_rad": 0.3476853285136915,
+          "xy_m": [
+            -0.1343080659753292,
+            0.21724755328215423
+          ]
+        },
+        {
+          "name": "square_coaster",
+          "table_xy_m": [
+            0.07353278783011744,
+            0.2429392536433206
+          ],
+          "yaw_rad": 0.18153741055990383,
+          "xy_m": [
+            0.07353278783011744,
+            0.2429392536433206
+          ]
+        },
+        {
+          "name": "marker",
+          "table_xy_m": [
+            0.23188356520611864,
+            0.19228386404181572
+          ],
+          "yaw_rad": -0.5240610026586142,
+          "xy_m": [
+            0.23188356520611864,
+            0.19228386404181572
+          ]
+        },
+        {
+          "name": "eraser",
+          "table_xy_m": [
+            0.38685872463766785,
+            0.11377817679989845
+          ],
+          "yaw_rad": 0.3752720264797029,
+          "xy_m": [
+            0.38685872463766785,
+            0.11377817679989845
+          ]
+        },
+        {
+          "name": "memo_pad",
+          "table_xy_m": [
+            -0.4712414662068581,
+            0.040749029797227304
+          ],
+          "yaw_rad": 0.3192381849475067,
+          "xy_m": [
+            -0.4712414662068581,
+            0.040749029797227304
+          ]
+        }
+      ],
+      "initial_clutter_pixels": [
+        10978,
+        7845,
+        4881,
+        4027,
+        3509,
+        2129
+      ],
+      "task_checks": {
+        "grasp, tactile classification and final placements": true,
+        "expert data exported": true,
+        "finite synchronized 14D state and action": true,
+        "physical trace agrees with frame count": true,
+        "no detected task-clutter contacts": true
+      },
+      "resolution": [
+        1280,
+        960
+      ],
+      "fps": 30,
+      "decoded_frames": 2406,
+      "codec": "h264",
+      "sha256": "57c217ba02bfff361c467fff1ceb006bf98c92e26daf8806e13440118296b717",
+      "bytes": 9232721,
+      "success": true,
+      "reference_frames": 2406
+    },
+    {
+      "file": "PD2_medium_color.mp4",
+      "task": "PD2",
+      "difficulty": "medium",
+      "seed": 3,
+      "robot": "dual Piper",
+      "light": "green",
+      "light_name": "树荫绿反光",
+      "material": "metal",
+      "material_name": "拉丝金属",
+      "texture_number": 89,
+      "roughness": 0.48,
+      "metallic": 0.65,
+      "clutter": [
+        {
+          "name": "notebook",
+          "table_xy_m": [
+            -0.3612505123018719,
+            0.24114096704885396
+          ],
+          "yaw_rad": -0.15961064269475306,
+          "xy_m": [
+            -0.3612505123018719,
+            0.24114096704885396
+          ]
+        },
+        {
+          "name": "phone",
+          "table_xy_m": [
+            -0.13967020539307795,
+            0.2336634849581532
+          ],
+          "yaw_rad": 0.5759032732454112,
+          "xy_m": [
+            -0.13967020539307795,
+            0.2336634849581532
+          ]
+        },
+        {
+          "name": "square_coaster",
+          "table_xy_m": [
+            0.0646943562279681,
+            0.25504172188033025
+          ],
+          "yaw_rad": 0.16033303213042308,
+          "xy_m": [
+            0.0646943562279681,
+            0.25504172188033025
+          ]
+        },
+        {
+          "name": "marker",
+          "table_xy_m": [
+            0.2406386202534636,
+            0.1814596359988544
+          ],
+          "yaw_rad": -0.46548693206495767,
+          "xy_m": [
+            0.2406386202534636,
+            0.1814596359988544
+          ]
+        },
+        {
+          "name": "eraser",
+          "table_xy_m": [
+            0.38683616070843263,
+            0.10659583496036984
+          ],
+          "yaw_rad": 0.20521238109774548,
+          "xy_m": [
+            0.38683616070843263,
+            0.10659583496036984
+          ]
+        },
+        {
+          "name": "memo_pad",
+          "table_xy_m": [
+            -0.4576541856337121,
+            0.04598077772074544
+          ],
+          "yaw_rad": 0.09599404118425112,
+          "xy_m": [
+            -0.4576541856337121,
+            0.04598077772074544
+          ]
+        }
+      ],
+      "initial_clutter_pixels": [
+        11495,
+        7494,
+        4872,
+        4330,
+        3448,
+        2296
+      ],
+      "task_checks": {
+        "grasp, tactile classification and final placements": true,
+        "expert data exported": true,
+        "finite synchronized 14D state and action": true,
+        "physical trace agrees with frame count": true,
+        "no detected task-clutter contacts": true
+      },
+      "resolution": [
+        1280,
+        960
+      ],
+      "fps": 30,
+      "decoded_frames": 2098,
+      "codec": "h264",
+      "sha256": "cbfbdc00703d8e8f84d7a72861058952493923fc747365ad6e6e10604c928514",
+      "bytes": 9239939,
+      "success": true,
+      "reference_frames": 2098
+    },
+    {
+      "file": "PD2_hard_color.mp4",
+      "task": "PD2",
+      "difficulty": "hard",
+      "seed": 9,
+      "robot": "dual Piper",
+      "light": "blue",
+      "light_name": "冷蓝窗光",
+      "material": "terracotta",
+      "material_name": "砖红哑光",
+      "texture_number": 51,
+      "roughness": 0.84,
+      "metallic": 0.0,
+      "clutter": [
+        {
+          "name": "notebook",
+          "table_xy_m": [
+            -0.3551427358650719,
+            0.23238455047909654
+          ],
+          "yaw_rad": -0.11279885839627513,
+          "xy_m": [
+            -0.3551427358650719,
+            0.23238455047909654
+          ]
+        },
+        {
+          "name": "phone",
+          "table_xy_m": [
+            -0.14488889658692766,
+            0.2186089809552615
+          ],
+          "yaw_rad": 0.5799035446375611,
+          "xy_m": [
+            -0.14488889658692766,
+            0.2186089809552615
+          ]
+        },
+        {
+          "name": "square_coaster",
+          "table_xy_m": [
+            0.05610599451707714,
+            0.24089713527613377
+          ],
+          "yaw_rad": 0.19507076100882095,
+          "xy_m": [
+            0.05610599451707714,
+            0.24089713527613377
+          ]
+        },
+        {
+          "name": "marker",
+          "table_xy_m": [
+            0.23136946940727648,
+            0.17848368627978847
+          ],
+          "yaw_rad": -0.6136400924257498,
+          "xy_m": [
+            0.23136946940727648,
+            0.17848368627978847
+          ]
+        },
+        {
+          "name": "eraser",
+          "table_xy_m": [
+            0.3827197347444232,
+            0.10794867319179023
+          ],
+          "yaw_rad": 0.43664870866097,
+          "xy_m": [
+            0.3827197347444232,
+            0.10794867319179023
+          ]
+        },
+        {
+          "name": "memo_pad",
+          "table_xy_m": [
+            -0.45672622168005744,
+            0.04689680556696524
+          ],
+          "yaw_rad": 0.3218758823159033,
+          "xy_m": [
+            -0.45672622168005744,
+            0.04689680556696524
+          ]
+        }
+      ],
+      "initial_clutter_pixels": [
+        10558,
+        7429,
+        4694,
+        4214,
+        3579,
+        2173
+      ],
+      "task_checks": {
+        "grasp, tactile classification and final placements": true,
+        "expert data exported": true,
+        "finite synchronized 14D state and action": true,
+        "physical trace agrees with frame count": true,
+        "no detected task-clutter contacts": true
+      },
+      "resolution": [
+        1280,
+        960
+      ],
+      "fps": 30,
+      "decoded_frames": 3340,
+      "codec": "h264",
+      "sha256": "37e263298358efad62dd66d06d05bb57659dcf69cfdaf3cb6b3c13485c46f3d4",
+      "bytes": 11655631,
+      "success": true,
+      "reference_frames": 3340
+    },
+    {
+      "file": "PD4_easy_color.mp4",
+      "task": "PD4",
+      "difficulty": "easy",
+      "seed": 1798126257,
+      "robot": "dual ARX-X5",
+      "light": "day",
+      "light_name": "明亮漫射日光",
+      "material": "leather",
+      "material_name": "黑色皮纹",
+      "texture_number": 57,
+      "roughness": 0.64,
+      "metallic": 0.0,
+      "clutter": {
+        "notebook": {
+          "xy_m": [
+            -0.3643690142556729,
+            0.17882990451046704
+          ],
+          "yaw_rad": -0.14364181792775477
+        },
+        "phone": {
+          "xy_m": [
+            -0.15747401676041936,
+            0.21749694249026189
+          ],
+          "yaw_rad": 0.34902524265064805
+        },
+        "coaster": {
+          "xy_m": [
+            -0.08439339009963134,
+            0.0747020087526086
+          ],
+          "yaw_rad": 0.00721823837081173
+        },
+        "marker": {
+          "xy_m": [
+            0.09655785608568461,
+            0.2023929790584752
+          ],
+          "yaw_rad": -0.8026556178588401
+        },
+        "eraser": {
+          "xy_m": [
+            0.24920920088190307,
+            0.08232903247707572
+          ],
+          "yaw_rad": 0.26520122189986367
+        },
+        "memo_pad": {
+          "xy_m": [
+            0.3805178242811841,
+            0.18257905245349465
+          ],
+          "yaw_rad": -0.35284350090321637
+        },
+        "coffee_cup": {
+          "xy_m": [
+            -0.5019551638931234,
+            0.05201195644187054
+          ],
+          "yaw_rad": 0.08757206889801522
+        },
+        "pencil_case": {
+          "xy_m": [
+            0.06744664023322851,
+            0.03184906040831473
+          ],
+          "yaw_rad": -0.2443901212743068
+        }
+      },
+      "initial_clutter_pixels": {
+        "notebook": 5916,
+        "phone": 3208,
+        "coaster": 2645,
+        "marker": 2182,
+        "eraser": 5392,
+        "memo_pad": 11795,
+        "coffee_cup": 2420,
+        "pencil_case": 5820
+      },
+      "task_checks": {
+        "task success and no robot-spring contacts": true,
+        "bilateral grasps and real lifts": true,
+        "weighing order": true,
+        "correct sorting or selection": true,
+        "finite synchronized state and drive targets": true,
+        "no detected task-clutter contacts": true
+      },
+      "resolution": [
+        1280,
+        960
+      ],
+      "fps": 30,
+      "decoded_frames": 1240,
+      "codec": "h264",
+      "sha256": "3c4597cb39fad92ea7d56a0b534e985f680364b06c195f8bef0100ece8dac23b",
+      "bytes": 5835824,
+      "success": true,
+      "reference_frames": 1240
+    },
+    {
+      "file": "PD4_medium_color.mp4",
+      "task": "PD4",
+      "difficulty": "medium",
+      "seed": 1106714877,
+      "robot": "dual ARX-X5",
+      "light": "violet",
+      "light_name": "暮色冷暖混光",
+      "material": "mint",
+      "material_name": "薄荷绿面",
+      "texture_number": 42,
+      "roughness": 0.56,
+      "metallic": 0.0,
+      "clutter": {
+        "notebook": {
+          "xy_m": [
+            -0.37896373813739714,
+            0.1743381160267959
+          ],
+          "yaw_rad": -0.18630987190949613
+        },
+        "phone": {
+          "xy_m": [
+            -0.16160356909765786,
+            0.21825007172763378
+          ],
+          "yaw_rad": 0.2968992712357909
+        },
+        "coaster": {
+          "xy_m": [
+            -0.09622800866994383,
+            0.07241298392349069
+          ],
+          "yaw_rad": -0.13858754651460164
+        },
+        "marker": {
+          "xy_m": [
+            0.09609822838307734,
+            0.1967105802505166
+          ],
+          "yaw_rad": -0.5095187017897527
+        },
+        "eraser": {
+          "xy_m": [
+            0.2548651490226364,
+            0.07938990296808972
+          ],
+          "yaw_rad": 0.2251881049037063
+        },
+        "memo_pad": {
+          "xy_m": [
+            0.38621605146156335,
+            0.1816506636085694
+          ],
+          "yaw_rad": -0.038687311933556956
+        },
+        "coffee_cup": {
+          "xy_m": [
+            -0.4957841262629184,
+            0.06531356097637797
+          ],
+          "yaw_rad": 0.3372872450303421
+        },
+        "pencil_case": {
+          "xy_m": [
+            0.06815708773643503,
+            0.026250678087853002
+          ],
+          "yaw_rad": -0.29034638680251385
+        }
+      },
+      "initial_clutter_pixels": {
+        "notebook": 5823,
+        "phone": 3136,
+        "coaster": 2589,
+        "marker": 1946,
+        "eraser": 5518,
+        "memo_pad": 11749,
+        "coffee_cup": 2448,
+        "pencil_case": 5879
+      },
+      "task_checks": {
+        "task success and no robot-spring contacts": true,
+        "bilateral grasps and real lifts": true,
+        "weighing order": true,
+        "correct sorting or selection": true,
+        "finite synchronized state and drive targets": true,
+        "no detected task-clutter contacts": true
+      },
+      "resolution": [
+        1280,
+        960
+      ],
+      "fps": 30,
+      "decoded_frames": 1530,
+      "codec": "h264",
+      "sha256": "7e088ce74b0af1c222761ab8d781866c06c8174b7fc5f23ded57c1c6275660f4",
+      "bytes": 6695501,
+      "success": true,
+      "reference_frames": 1530
+    },
+    {
+      "file": "PD4_hard_color.mp4",
+      "task": "PD4",
+      "difficulty": "hard",
+      "seed": 979882415,
+      "robot": "dual ARX-X5",
+      "light": "gold",
+      "light_name": "低角度金色斜阳",
+      "material": "blue_weave",
+      "material_name": "蓝色织物",
+      "texture_number": 63,
+      "roughness": 0.92,
+      "metallic": 0.0,
+      "clutter": {
+        "notebook": {
+          "xy_m": [
+            -0.37068114707723576,
+            0.18739680856987478
+          ],
+          "yaw_rad": -0.08565466392895238
+        },
+        "phone": {
+          "xy_m": [
+            -0.16709813997513023,
+            0.2279214180444476
+          ],
+          "yaw_rad": 0.5270113640578291
+        },
+        "coaster": {
+          "xy_m": [
+            -0.08678057627749826,
+            0.07795866581928865
+          ],
+          "yaw_rad": 0.15967782013116338
+        },
+        "marker": {
+          "xy_m": [
+            0.09361628719989534,
+            0.20136952786077178
+          ],
+          "yaw_rad": -0.4645631731602999
+        },
+        "eraser": {
+          "xy_m": [
+            0.25628310280364336,
+            0.08164862901240641
+          ],
+          "yaw_rad": 0.35790358849124454
+        },
+        "memo_pad": {
+          "xy_m": [
+            0.3781622652540757,
+            0.17447193926292565
+          ],
+          "yaw_rad": -0.13880113702360602
+        },
+        "coffee_cup": {
+          "xy_m": [
+            -0.5048718013090411,
+            0.05376719382668578
+          ],
+          "yaw_rad": 0.35739810852869136
+        },
+        "pencil_case": {
+          "xy_m": [
+            0.07212751103677895,
+            0.03922101320321595
+          ],
+          "yaw_rad": -0.47444098061866136
+        }
+      },
+      "initial_clutter_pixels": {
+        "notebook": 6572,
+        "phone": 3702,
+        "coaster": 2830,
+        "marker": 1680,
+        "eraser": 4781,
+        "memo_pad": 5506,
+        "coffee_cup": 2397,
+        "pencil_case": 5789
+      },
+      "task_checks": {
+        "task success and no robot-spring contacts": true,
+        "bilateral grasps and real lifts": true,
+        "weighing order": true,
+        "correct sorting or selection": true,
+        "finite synchronized state and drive targets": true,
+        "no detected task-clutter contacts": true
+      },
+      "resolution": [
+        1280,
+        960
+      ],
+      "fps": 30,
+      "decoded_frames": 3390,
+      "codec": "h264",
+      "sha256": "c5f4164ea4fe0fe42538c81d6b942abc707c2382383698be5b1d97906ecca6c4",
+      "bytes": 16831989,
+      "success": true,
+      "reference_frames": 3390
+    },
+    {
+      "file": "SD2_easy_color.mp4",
+      "task": "SD2",
+      "difficulty": "easy",
+      "seed": 1702297266,
+      "robot": "Aloha AgileX",
+      "light": "cyan",
+      "light_name": "青碧玻璃透光",
+      "material": "walnut",
+      "material_name": "深棕木纹",
+      "texture_number": 9,
+      "roughness": 0.74,
+      "metallic": 0.0,
+      "clutter": [
+        {
+          "name": "notebook",
+          "table_xy_m": [
+            -0.31506187933785534,
+            0.04376651533990378
+          ],
+          "yaw_rad": -0.2606337619689784,
+          "xy_m": [
+            -0.31506187933785534,
+            0.04376651533990378
+          ]
+        },
+        {
+          "name": "phone",
+          "table_xy_m": [
+            -0.10819182830828872,
+            0.06294059719906414
+          ],
+          "yaw_rad": 0.5709811566615166,
+          "xy_m": [
+            -0.10819182830828872,
+            0.06294059719906414
+          ]
+        },
+        {
+          "name": "square_coaster",
+          "table_xy_m": [
+            0.08617949311827816,
+            0.05844761755895266
+          ],
+          "yaw_rad": 0.12483971717096458,
+          "xy_m": [
+            0.08617949311827816,
+            0.05844761755895266
+          ]
+        },
+        {
+          "name": "marker",
+          "table_xy_m": [
+            0.24138754885165237,
+            0.058789098404763256
+          ],
+          "yaw_rad": -0.7958164418117911,
+          "xy_m": [
+            0.24138754885165237,
+            0.058789098404763256
+          ]
+        },
+        {
+          "name": "eraser",
+          "table_xy_m": [
+            0.37149235325093183,
+            -0.02881360361071633
+          ],
+          "yaw_rad": 0.23058293230939803,
+          "xy_m": [
+            0.37149235325093183,
+            -0.02881360361071633
+          ]
+        },
+        {
+          "name": "memo_pad",
+          "table_xy_m": [
+            -0.35560933779445675,
+            -0.1443909198270146
+          ],
+          "yaw_rad": 0.11734583394903264,
+          "xy_m": [
+            -0.35560933779445675,
+            -0.1443909198270146
+          ]
+        }
+      ],
+      "initial_clutter_pixels": {
+        "notebook": 464,
+        "phone": 241,
+        "square_coaster": 269,
+        "marker": 221,
+        "eraser": 588,
+        "memo_pad": 7
+      },
+      "task_checks": {
+        "ball reaches goal under original success rule": true,
+        "no props in logged ball contacts": true,
+        "trajectory and video frame alignment": true
+      },
+      "resolution": [
+        1280,
+        960
+      ],
+      "fps": 30,
+      "decoded_frames": 344,
+      "codec": "h264",
+      "sha256": "b7f787e7cc1f7734b13973a2b4bb36c088c4edcb38d17adb9c39e9df4599acf5",
+      "bytes": 1723580,
+      "success": true,
+      "reference_frames": 344
+    },
+    {
+      "file": "SD2_medium_color.mp4",
+      "task": "SD2",
+      "difficulty": "medium",
+      "seed": 1806827942,
+      "robot": "Aloha AgileX",
+      "light": "rose",
+      "light_name": "玫红晚霞侧光",
+      "material": "tile",
+      "material_name": "米色方砖",
+      "texture_number": 25,
+      "roughness": 0.45,
+      "metallic": 0.0,
+      "clutter": [
+        {
+          "name": "notebook",
+          "table_xy_m": [
+            -0.3184072040373339,
+            0.04433108036912207
+          ],
+          "yaw_rad": -0.07885180951898679,
+          "xy_m": [
+            -0.3184072040373339,
+            0.04433108036912207
+          ]
+        },
+        {
+          "name": "phone",
+          "table_xy_m": [
+            -0.09276916023177506,
+            0.06748420577417266
+          ],
+          "yaw_rad": 0.5356354332534061,
+          "xy_m": [
+            -0.09276916023177506,
+            0.06748420577417266
+          ]
+        },
+        {
+          "name": "square_coaster",
+          "table_xy_m": [
+            0.08262102857818078,
+            0.06880750949224013
+          ],
+          "yaw_rad": 0.18286186764255763,
+          "xy_m": [
+            0.08262102857818078,
+            0.06880750949224013
+          ]
+        },
+        {
+          "name": "marker",
+          "table_xy_m": [
+            0.2551341708750336,
+            0.05179116736843258
+          ],
+          "yaw_rad": -0.7343208881486796,
+          "xy_m": [
+            0.2551341708750336,
+            0.05179116736843258
+          ]
+        },
+        {
+          "name": "eraser",
+          "table_xy_m": [
+            0.37323316506471366,
+            -0.035534893712154986
+          ],
+          "yaw_rad": 0.2496452825610689,
+          "xy_m": [
+            0.37323316506471366,
+            -0.035534893712154986
+          ]
+        },
+        {
+          "name": "memo_pad",
+          "table_xy_m": [
+            -0.3584348930998906,
+            -0.1541396660222609
+          ],
+          "yaw_rad": 0.24646162563349513,
+          "xy_m": [
+            -0.3584348930998906,
+            -0.1541396660222609
+          ]
+        }
+      ],
+      "initial_clutter_pixels": {
+        "notebook": 447,
+        "phone": 242,
+        "square_coaster": 269,
+        "marker": 223,
+        "eraser": 585,
+        "memo_pad": 0
+      },
+      "task_checks": {
+        "ball reaches goal under original success rule": true,
+        "no props in logged ball contacts": true,
+        "trajectory and video frame alignment": true
+      },
+      "resolution": [
+        1280,
+        960
+      ],
+      "fps": 30,
+      "decoded_frames": 1287,
+      "codec": "h264",
+      "sha256": "4b4c71e3c44176e7d9ce977e23886c32171c01d37051535cfe61141dbfb798c6",
+      "bytes": 6284659,
+      "success": true,
+      "reference_frames": 1287
+    },
+    {
+      "file": "SD2_hard_color.mp4",
+      "task": "SD2",
+      "difficulty": "hard",
+      "seed": 575928866,
+      "robot": "Aloha AgileX",
+      "light": "indigo",
+      "light_name": "靛蓝夜窗逆光",
+      "material": "cork",
+      "material_name": "软木颗粒",
+      "texture_number": 21,
+      "roughness": 0.9,
+      "metallic": 0.0,
+      "clutter": [
+        {
+          "name": "notebook",
+          "table_xy_m": [
+            -0.30688454589919373,
+            0.04450466608391939
+          ],
+          "yaw_rad": -0.1997291184104349,
+          "xy_m": [
+            -0.30688454589919373,
+            0.04450466608391939
+          ]
+        },
+        {
+          "name": "phone",
+          "table_xy_m": [
+            -0.10684188512468158,
+            0.057445573849475594
+          ],
+          "yaw_rad": 0.29790301948078657,
+          "xy_m": [
+            -0.10684188512468158,
+            0.057445573849475594
+          ]
+        },
+        {
+          "name": "square_coaster",
+          "table_xy_m": [
+            0.08257264912185285,
+            0.07260504275656032
+          ],
+          "yaw_rad": 0.2602912808667003,
+          "xy_m": [
+            0.08257264912185285,
+            0.07260504275656032
+          ]
+        },
+        {
+          "name": "marker",
+          "table_xy_m": [
+            0.24184492528346396,
+            0.04784080571123555
+          ],
+          "yaw_rad": -0.5993388352418618,
+          "xy_m": [
+            0.24184492528346396,
+            0.04784080571123555
+          ]
+        },
+        {
+          "name": "eraser",
+          "table_xy_m": [
+            0.37891824224504883,
+            -0.03262247750100948
+          ],
+          "yaw_rad": 0.38414574614797636,
+          "xy_m": [
+            0.37891824224504883,
+            -0.03262247750100948
+          ]
+        },
+        {
+          "name": "memo_pad",
+          "table_xy_m": [
+            -0.36105218419594803,
+            -0.14415132326126562
+          ],
+          "yaw_rad": 0.29481719556191543,
+          "xy_m": [
+            -0.36105218419594803,
+            -0.14415132326126562
+          ]
+        }
+      ],
+      "initial_clutter_pixels": {
+        "notebook": 467,
+        "phone": 235,
+        "square_coaster": 267,
+        "marker": 207,
+        "eraser": 566,
+        "memo_pad": 5
+      },
+      "task_checks": {
+        "ball reaches goal under original success rule": true,
+        "no props in logged ball contacts": true,
+        "trajectory and video frame alignment": true
+      },
+      "resolution": [
+        1280,
+        960
+      ],
+      "fps": 30,
+      "decoded_frames": 2207,
+      "codec": "h264",
+      "sha256": "2e9da9e8c6cd46b56c1fba2e1ae9ce39008fb500f7b149a2dff48cbe0577741b",
+      "bytes": 8103734,
+      "success": true,
+      "reference_frames": 2207
+    }
+  ]
+}
