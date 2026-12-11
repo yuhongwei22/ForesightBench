@@ -1,0 +1,12 @@
+{
+  "task": "PD1_easy",
+  "train_episode": 0,
+  "seed": 500,
+  "success": true,
+  "video_frames": 779,
+  "render_size": [
+    2560,
+    1440
+  ],
+  "video_fps": 30
+}

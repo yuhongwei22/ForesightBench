@@ -1,0 +1,12 @@
+{
+  "task": "SD2_hard",
+  "train_episode": 0,
+  "seed": 1845936829,
+  "success": true,
+  "video_frames": 1529,
+  "render_size": [
+    2560,
+    1440
+  ],
+  "video_fps": 30
+}

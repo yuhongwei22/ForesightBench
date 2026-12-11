@@ -1,0 +1,25 @@
+{
+  "schema": "bank_shot_expert_v1",
+  "frames": 1594,
+  "physics_control_rows": 12741,
+  "dt_s": 0.004000000189989805,
+  "image_interval_steps": 8,
+  "nominal_image_hz": 31.249998515704718,
+  "native_dimension": 14,
+  "action_dimension": 14,
+  "arm_order": "left6,left_grip,right6,right_grip",
+  "left_reference": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "native_semantics": "12 arm joint DRIVE TARGET angles in rad, plus two normalized gripper COMMANDS; not measured arm state",
+  "measured_semantics": "12 measured joint angles in rad; gripper slots retain commands. Full articulation qpos records actual finger joints.",
+  "alignment": "Control row k (k>0) was held during (t[k-1],t[k]]. Observation at row k pairs with row k+1 for next-tick target. Last action_valid=False.",
+  "rgb_encoding": "OpenCV JPEG, same convention as upstream converter. Decode with cv2.imdecode; verify channel convention with a scene frame before training.",
+  "replay_warning": "Images are subsampled; next-frame targets held constant will not replay the full contact controller. Exact joint replay needs every control tick and identical timestep/PD/contact settings; it is not physically revalidated here."
+}
